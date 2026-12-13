@@ -25,6 +25,6 @@ A simple desktop calculator built using Python and Tkinter.
 ```bash
 python calculator.py
 ```
-![Calculator Preview](./calculator.png)
+![Calculator Preview](./Calculator.png)
 
 Created by Yuva Karunya.
